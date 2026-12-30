@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#0b1324">
+	<title>授信档案智审员 · DeepSeek 多智能体工作台</title>
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='30' font-family='Arial' font-weight='700' fill='white'%3EDS%3C/text%3E%3C/svg%3E">
+	<link rel="stylesheet" href="/static/styles.css">
+	<script defer src="/static/app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+	<aside class="sidebar" id="sidebar">
+		<div class="brand">
+			<div class="brand-mark">DS</div>
+			<div>
+				<div class="brand-name">授信档案智审员</div>
+				<div class="brand-sub">DeepSeek Multi-Agent</div>
+			</div>
+		</div>
+		<div id="engineCard" class="engine-card"></div>
+		<div class="sidebar-label">
+			<span>审查样本</span>
+			<span id="caseCount" class="sidebar-count">7 套</span>
+		</div>
+		<div id="caseList" class="case-list"></div>
+		<div class="sidebar-footer">
+			<div class="sidebar-footer-title">教学演示环境</div>
+			<div>全部样本为合成脱敏数据，不接入任何真实信贷系统，不构成授信决策依据。</div>
+		</div>
+	</aside>
+
+	<main class="main">
+		<header class="topbar">
+			<div class="topbar-title">
+				<div class="eyebrow"><span class="pulse-dot"></span> DeepSeek 智能体工作台</div>
+				<h1>授信档案智审工作台</h1>
+				<p class="subtitle">从扫描件识读、制度检索到证据链报告的全流程可视化审查</p>
+			</div>
+			<div class="topbar-actions">
+				<label class="ablation-control" for="ablationSelect">
+					<span>实验组</span>
+					<select id="ablationSelect" title="A/B/C/D 能力裁剪组；默认 D 完整系统">
+						<option value="D">D · 完整系统</option>
+						<option value="C">C · 无长期记忆</option>
+						<option value="B">B · 工具对照</option>
+						<option value="A">A · 基础对照</option>
+					</select>
+				</label>
+				<button id="runBtn" class="btn btn-primary" data-action="run" type="button">
+					<span class="btn-icon" id="runBtnIcon"></span>
+					<span id="runBtnText">启动 DeepSeek 智审</span>
+				</button>
+			</div>
+		</header>
+
+		<div id="configAlert" class="alert-slot"></div>
+		<section id="caseHero"></section>
+		<section id="metricsGrid" class="metrics-grid"></section>
+
+		<section class="pipeline-card">
+			<div class="pipeline-head">
+				<div>
+					<h2>智能体协作流水线</h2>
+					<p id="pipelineSub">8 个智能体阶段 · DeepSeek 驱动</p>
+				</div>
+				<div class="progress-wrap">
+					<span id="progressLabel">0%</span>
+					<div class="progress-track"><div id="progressBar" class="progress-bar"></div></div>
+				</div>
+			</div>
+			<div id="pipeline" class="pipeline"></div>
+			<div id="liveStrip" class="live-strip"></div>
+		</section>
+
+		<nav id="tabs" class="tabs" aria-label="审查结果视图"></nav>
+		<section id="panel" class="panel"></section>
+
+		<footer class="app-footer">
+			<span>授信档案"智审员" · 多智能体协作教学实验</span>
+			<span>推理引擎：DeepSeek · 全部样本为合成脱敏数据</span>
+		</footer>
+	</main>
+</div>
+<div id="toastRoot" class="toast-root" aria-live="polite"></div>
+<div id="modalRoot"></div>
+</body>
+</html>

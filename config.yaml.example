@@ -1,0 +1,31 @@
+# 复制为 config.yaml；密钥推荐写入项目根目录 .env（示例见 .env.example）
+# 文本推理模型与视觉模型均使用 DeepSeek
+llm:
+  provider: "deepseek"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-flash"
+  api_key_env: "DEEPSEEK_API_KEY"
+
+generation:
+  temperature: 0.2
+  top_p: 0.95
+  max_tokens: 16384
+
+# deepseek-flash 支持图像理解；如需更强文本推理可改为 deepseek-v4-pro（不支持图像）
+vlm:
+  provider: "deepseek"
+  base_url: "https://api.deepseek.com"
+  model: "deepseek-flash"
+  api_key_env: "DEEPSEEK_API_KEY"
+
+runtime:
+  max_retries: 3
+  max_react_rounds: 3
+
+audit:
+  confidence_threshold: 0.75
+  debt_ratio_limit: 0.70
+  interest_coverage_min: 1.0
+  current_ratio_min: 1.0
+  require_evidence: true
+  block_on_critical: true

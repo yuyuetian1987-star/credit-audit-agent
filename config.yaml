@@ -1,0 +1,30 @@
+# 全部智能体统一由 DeepSeek 提供；密钥从项目根目录 .env 或系统环境变量读取
+llm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-flash
+  api_key_env: DEEPSEEK_API_KEY
+
+generation:
+  temperature: 0.2
+  top_p: 0.95
+  max_tokens: 16384
+
+# 扫描件理解：DeepSeek 多模态模型（deepseek-flash 支持图像理解）
+vlm:
+  provider: deepseek
+  base_url: https://api.deepseek.com
+  model: deepseek-flash
+  api_key_env: DEEPSEEK_API_KEY
+
+runtime:
+  max_retries: 3
+  max_react_rounds: 3
+
+audit:
+  confidence_threshold: 0.75
+  debt_ratio_limit: 0.7
+  interest_coverage_min: 1.0
+  current_ratio_min: 1.0
+  require_evidence: true
+  block_on_critical: true
