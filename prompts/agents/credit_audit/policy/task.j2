@@ -1,0 +1,7 @@
+请逐条比对制度条款并输出可验证的合规结论。
+授信档案：{{ case_json }}
+制度库、清单与阈值：{{ rules_json }}
+上游材料核验与一致性结果：{{ upstream_json }}
+ReAct 工具观察（tool_json）：{{ tool_json }}
+运行补充信息：{{ extra_json }}
+只输出 ComplianceResult；条款号与条款原文必须逐字来自制度库，工具没有提供的财务指标不得自行计算。
