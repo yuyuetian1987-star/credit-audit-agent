@@ -15,7 +15,6 @@ pip install -r requirements.txt
 
 # 1) 配置 DeepSeek 密钥（写入项目根目录 .env，该文件已加入 .gitignore）
 #    Windows PowerShell: Copy-Item .env.example .env
-#    macOS / Linux:      cp .env.example .env
 #    然后在 .env 中填写 DEEPSEEK_API_KEY=sk-...
 
 # 2) 生成模拟档案与 gold 标注
@@ -234,7 +233,6 @@ credit-audit-agent/
 
 ## 7. 关键机制说明
 
-- **无本地 offline 模式**：CLI 不再接受 `--mode offline`，Web 不提供切换开关；旧 `RuleEngine` 与 `offline_trace` 已删除。`engine.py` 只剩能力裁剪配置。
 - **确定性工具不是降级 AI**：`search_policy`、`get_policy_rule`、`calc_financial_indicators` 等是 DeepSeek 通过 Function Calling 调用的工具，或编排器为门禁做的程序化校验；它们不产生替代模型的业务判断。
 - **DeepSeek Vision 感知失败即失败**：不会回退到 `case.json` 中预置字段。
 - **Pydantic 校验 + 错误反馈**：角色输出不符合契约时，把错误反馈给 DeepSeek 重新生成（最多 3 次）；仍失败则工作流失败。
