@@ -1,0 +1,68 @@
+# 授信档案材料上报规范（教学用脱敏/示例规则，非真实行内制度）
+# 由《授信档案材料上报规范》思路提炼：按「贷款品种 × 担保方式 × 客户类型」确定清单
+version: "TEACH-2026.1"
+naming_rule: "{cust_no}_{doc_type}_{seq}.pdf"
+package_required_files:
+  - "授信审查意见书.md"
+  - "材料补正清单.md"
+
+default_profile: "流动资金贷款|抵押|企业"
+
+profiles:
+  "流动资金贷款|抵押|企业":
+    required:
+      - {doc_type: "授信申请书", min_pages: 1, need_seal: true, need_signature: true}
+      - {doc_type: "营业执照", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "公司章程", min_pages: 1, need_seal: false, need_signature: false}
+      - {doc_type: "近三年财务报表", min_pages: 3, need_seal: true, need_signature: false}
+      - {doc_type: "银行流水", min_pages: 1, need_seal: false, need_signature: false, recent_months: 3}
+      - {doc_type: "征信报告", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "担保材料", min_pages: 1, need_seal: true, need_signature: true}
+      - {doc_type: "审批表", min_pages: 1, need_seal: true, need_signature: true}
+    max_amount_wan: 3000
+    max_term_months: 36
+    min_confidence: 0.75
+
+  "流动资金贷款|信用|企业":
+    required:
+      - {doc_type: "授信申请书", min_pages: 1, need_seal: true, need_signature: true}
+      - {doc_type: "营业执照", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "近三年财务报表", min_pages: 3, need_seal: true, need_signature: false}
+      - {doc_type: "银行流水", min_pages: 1, need_seal: false, need_signature: false, recent_months: 6}
+      - {doc_type: "征信报告", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "审批表", min_pages: 1, need_seal: true, need_signature: true}
+    max_amount_wan: 1000
+    max_term_months: 24
+    min_confidence: 0.75
+
+  "个人经营贷|保证|个人":
+    required:
+      - {doc_type: "授信申请书", min_pages: 1, need_seal: false, need_signature: true}
+      - {doc_type: "身份证", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "营业执照", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "银行流水", min_pages: 1, need_seal: false, need_signature: false, recent_months: 6}
+      - {doc_type: "征信报告", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "担保材料", min_pages: 1, need_seal: false, need_signature: true}
+      - {doc_type: "审批表", min_pages: 1, need_seal: true, need_signature: true}
+    max_amount_wan: 300
+    max_term_months: 36
+    min_confidence: 0.75
+
+  "农户小额贷款|保证|个人":
+    required:
+      - {doc_type: "授信申请书", min_pages: 1, need_seal: false, need_signature: true}
+      - {doc_type: "身份证", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "征信报告", min_pages: 1, need_seal: false, need_signature: false, check_expiry: true}
+      - {doc_type: "担保材料", min_pages: 1, need_seal: false, need_signature: true}
+      - {doc_type: "审批表", min_pages: 1, need_seal: true, need_signature: true}
+    max_amount_wan: 50
+    max_term_months: 24
+    min_confidence: 0.75
+
+# 一致性核验：跨材料必须一致的字段
+consistency_fields:
+  - "客户名称"
+  - "统一社会信用代码"
+  - "申请金额"
+  - "申请期限"
+  - "营业收入"

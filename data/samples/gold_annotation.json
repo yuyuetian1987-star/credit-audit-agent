@@ -1,0 +1,99 @@
+{
+  "version": "TEACH-2026.1",
+  "cases": {
+    "S01": {
+      "missing": [],
+      "expired": [],
+      "quality_docs": [],
+      "conflict_fields": [],
+      "clause_nos": [],
+      "risk_tags": [],
+      "expected_conclusion": "通过"
+    },
+    "S02": {
+      "missing": [
+        "银行流水"
+      ],
+      "expired": [
+        "营业执照"
+      ],
+      "quality_docs": [],
+      "conflict_fields": [],
+      "clause_nos": [
+        "DA-2026-001",
+        "DA-2026-002"
+      ],
+      "risk_tags": [],
+      "expected_conclusion": "退回补正"
+    },
+    "S03": {
+      "missing": [],
+      "expired": [],
+      "quality_docs": [],
+      "conflict_fields": [
+        "申请金额",
+        "营业收入"
+      ],
+      "clause_nos": [],
+      "risk_tags": [],
+      "expected_conclusion": "退回补正"
+    },
+    "S04": {
+      "missing": [],
+      "expired": [],
+      "quality_docs": [],
+      "conflict_fields": [],
+      "clause_nos": [
+        "XD-2026-007"
+      ],
+      "risk_tags": [
+        "保证人逾期",
+        "担保能力不足"
+      ],
+      "expected_conclusion": "退回补正"
+    },
+    "S05": {
+      "missing": [],
+      "expired": [],
+      "quality_docs": [],
+      "conflict_fields": [],
+      "clause_nos": [
+        "XD-2026-003",
+        "XD-2026-009"
+      ],
+      "risk_tags": [
+        "客户集中度超限"
+      ],
+      "expected_conclusion": "退回补正"
+    },
+    "S06": {
+      "missing": [],
+      "expired": [],
+      "quality_docs": [
+        "近三年财务报表"
+      ],
+      "conflict_fields": [],
+      "clause_nos": [
+        "DA-2026-001",
+        "DA-2026-003"
+      ],
+      "risk_tags": [],
+      "expected_conclusion": "转人工"
+    },
+    "S07": {
+      "missing": [],
+      "expired": [],
+      "quality_docs": [],
+      "conflict_fields": [],
+      "clause_nos": [
+        "FX-2026-012",
+        "FX-2026-013"
+      ],
+      "risk_tags": [
+        "资产负债率过高",
+        "利息保障倍数不足"
+      ],
+      "expected_conclusion": "退回补正"
+    }
+  }
+}

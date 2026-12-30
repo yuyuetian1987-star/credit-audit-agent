@@ -1,0 +1,96 @@
+{
+  "version": "TEACH-2026.1",
+  "source": "教学用脱敏制度摘录（模拟信贷制度库，非真实行内制度）",
+  "clauses": [
+    {
+      "clause_no": "XD-2026-003",
+      "title": "流动资金贷款单户授信额度上限",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "单户流动资金贷款授信额度不得超过 3000 万元；确需超过的，应报上一级有权审批机构审批。",
+      "keywords": ["流动资金贷款", "授信额度", "上限", "超权限", "额度"],
+      "rule": {"type": "max_amount_wan", "value": 3000},
+      "severity": "critical"
+    },
+    {
+      "clause_no": "XD-2026-004",
+      "title": "授信期限管理",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "流动资金贷款授信期限原则上不超过 36 个月，超过该期限的须专项说明并履行例外审批程序。",
+      "keywords": ["期限", "授信期限", "月", "长期"],
+      "rule": {"type": "max_term_months", "value": 36},
+      "severity": "major"
+    },
+    {
+      "clause_no": "XD-2026-007",
+      "title": "保证人准入与征信要求",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "保证人近两年内不得存在逾期记录，且担保能力应覆盖担保债权本息；不符合要求的应更换保证人或追加担保。",
+      "keywords": ["保证人", "担保", "征信", "逾期", "担保能力"],
+      "rule": {"type": "guarantor_check", "value": true},
+      "severity": "critical"
+    },
+    {
+      "clause_no": "XD-2026-009",
+      "title": "客户集中度限额",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "单一集团客户授信余额占各项资本净额比例不得超过 15%，超限额的不得新增授信。",
+      "keywords": ["集中度", "集团客户", "限额", "占比"],
+      "rule": {"type": "concentration_max", "value": 0.15},
+      "severity": "critical"
+    },
+    {
+      "clause_no": "FX-2026-012",
+      "title": "资产负债率审慎要求",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "借款人资产负债率高于 70% 的，应列为审慎类客户，须补充偿债来源分析并逐级复核。",
+      "keywords": ["资产负债率", "偿债能力", "杠杆", "财务指标"],
+      "rule": {"type": "debt_ratio_max", "value": 0.70},
+      "severity": "major"
+    },
+    {
+      "clause_no": "FX-2026-013",
+      "title": "利息保障倍数要求",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "利息保障倍数低于 1 的，视为经营现金流不足以覆盖利息支出，应审慎介入并追加风险缓释措施。",
+      "keywords": ["利息保障倍数", "偿债能力", "现金流", "财务指标"],
+      "rule": {"type": "interest_coverage_min", "value": 1.0},
+      "severity": "major"
+    },
+    {
+      "clause_no": "DA-2026-001",
+      "title": "授信档案材料齐全性",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "上报授信档案应按贷款品种与担保方式对应清单逐项齐备，缺失任一必备材料的不得上报。",
+      "keywords": ["材料", "齐全", "清单", "缺失", "上报规范"],
+      "rule": {"type": "checklist", "value": true},
+      "severity": "critical"
+    },
+    {
+      "clause_no": "DA-2026-002",
+      "title": "证照有效期与签章要求",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "营业执照、征信报告等有有效期要求的材料应在有效期内，申请书及审批表应签章齐全。",
+      "keywords": ["有效期", "过期", "营业执照", "签章", "印章"],
+      "rule": {"type": "validity", "value": true},
+      "severity": "major"
+    },
+    {
+      "clause_no": "DA-2026-003",
+      "title": "影像质量与人工复核",
+      "version": "TEACH-2026.1",
+      "effective_date": "2026-01-01",
+      "quote": "扫描影像模糊、印章或签名不可辨识的，应转人工核对，不得据此形成自动化审查结论。",
+      "keywords": ["影像", "扫描", "模糊", "清晰度", "人工"],
+      "rule": {"type": "image_quality", "value": true},
+      "severity": "major"
+    }
+  ]
+}

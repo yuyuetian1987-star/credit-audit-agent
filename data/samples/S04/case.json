@@ -1,0 +1,185 @@
+{
+  "case_id": "S04",
+  "cust_no": "C004",
+  "loan_type": "农户小额贷款",
+  "guarantee_type": "保证",
+  "customer_type": "个人",
+  "profile_key": "农户小额贷款|保证|个人",
+  "apply_amount_wan": 40,
+  "apply_term_months": 24,
+  "review_date": "2026-12-17",
+  "financials": {
+    "total_assets_wan": 2600.0,
+    "total_liabilities_wan": 1100.0,
+    "current_assets_wan": 1200.0,
+    "current_liabilities_wan": 700.0,
+    "ebit_wan": 320.0,
+    "interest_expense_wan": 80.0,
+    "revenue_wan": 4800.0,
+    "net_profit_wan": 240.0
+  },
+  "guarantor": {
+    "name": "王某（模拟）",
+    "has_overdue": true,
+    "capacity_wan": 10.0
+  },
+  "concentration_ratio": 0.05,
+  "business_info": {
+    "status": "存续",
+    "name": "某某农业发展有限公司",
+    "uscc": "91220100TEACH0001XY"
+  },
+  "docs": [
+    {
+      "file_id": "D01",
+      "doc_type": "授信申请书",
+      "filename": "S04_01_授信申请书.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": true,
+      "has_signature": true,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "统一社会信用代码",
+          "value": "91220100TEACH0001XY",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请金额",
+          "value": "40",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请期限",
+          "value": "24",
+          "confidence": 0.95
+        },
+        {
+          "name": "营业收入",
+          "value": "4800",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D02",
+      "doc_type": "身份证",
+      "filename": "S04_02_身份证.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": false,
+      "has_signature": false,
+      "expiry_date": "2030-12-31",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "张某（模拟）",
+          "confidence": 0.95
+        },
+        {
+          "name": "有效期至",
+          "value": "2030-12-31",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D03",
+      "doc_type": "征信报告",
+      "filename": "S04_03_征信报告.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": false,
+      "has_signature": false,
+      "expiry_date": "2030-12-31",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "张某（模拟）",
+          "confidence": 0.95
+        },
+        {
+          "name": "有效期至",
+          "value": "2030-12-31",
+          "confidence": 0.95
+        },
+        {
+          "name": "逾期记录",
+          "value": "有",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D04",
+      "doc_type": "担保材料",
+      "filename": "S04_04_担保材料.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": true,
+      "has_signature": true,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "保证人",
+          "value": "李某（模拟）",
+          "confidence": 0.95
+        },
+        {
+          "name": "担保能力",
+          "value": "10",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D05",
+      "doc_type": "审批表",
+      "filename": "S04_05_审批表.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": true,
+      "has_signature": true,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请金额",
+          "value": "40",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请期限",
+          "value": "24",
+          "confidence": 0.95
+        }
+      ]
+    }
+  ],
+  "sample_note": "全部为教学用合成数据"
+}

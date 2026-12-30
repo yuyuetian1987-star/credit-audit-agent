@@ -1,0 +1,160 @@
+{
+  "job_id": "S02_20261230_163640_096799",
+  "events": [
+    {
+      "ts": "2026-12-30T16:36:40",
+      "type": "stage_start",
+      "content": {
+        "stage": "intake"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:36:49",
+      "type": "memory_load",
+      "content": "历史送审 1 次；最近结论：退回补正；上次补件 4 项"
+    },
+    {
+      "ts": "2026-12-30T16:36:49",
+      "type": "stage_output",
+      "content": {
+        "stage": "intake",
+        "summary": "已受理 7 份材料；本案为农业企业流动资金贷款、以抵押方式担保，需按“流动资金贷款|抵押|企业”清单核查材料齐全性、证照有效期与担保落实情况，并结合客户历史退回补正提示安排重点复核。"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:36:49",
+      "type": "stage_start",
+      "content": {
+        "stage": "material"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:36:57",
+      "type": "stage_output",
+      "content": {
+        "stage": "material",
+        "summary": "必备材料 8 项（授信申请书、营业执照、公司章程、近三年财务报表、银行流水、征信报告、担保材料、审批表）；缺失 1 项（银行流水，critical）；过期 1 项（营业执照，有效期至 2025-06-30，早于审查基准日 2026-12-17，critical）；页数/签章/流水月份不合规 0 项（授信申请书 1 页已签章、近三年财务报表 3 页已盖章、担保材料与审批表均签章齐全、征信报告有效期至 2030-12-31 在有效期内）；影像质量与字段置信度均为 clear/0.95，高于阈值 0.75，quality_docs 为空；转人工核对项 0 项。共生成 2 条 finding。"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:36:57",
+      "type": "stage_start",
+      "content": {
+        "stage": "consistency"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:36:58",
+      "type": "stage_output",
+      "content": {
+        "stage": "consistency",
+        "summary": "核验 5 个跨材料字段，发现 0 处矛盾"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:36:58",
+      "type": "stage_start",
+      "content": {
+        "stage": "policy"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:14",
+      "type": "stage_output",
+      "content": {
+        "stage": "policy",
+        "summary": "检索 9 条候选条款，命中 2 条"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:14",
+      "type": "stage_start",
+      "content": {
+        "stage": "risk"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:19",
+      "type": "stage_output",
+      "content": {
+        "stage": "risk",
+        "summary": "计算 5 项指标，识别 0 个风险信号"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:19",
+      "type": "stage_start",
+      "content": {
+        "stage": "report"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:41",
+      "type": "stage_output",
+      "content": {
+        "stage": "report",
+        "summary": "本案（S02，C002）审查结论为退回补正，共 4 条阻塞性 finding（缺失必备材料银行流水、营业执照过期及对应 2 条条款命中），补正清单列示 4 项补正事项。"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:41",
+      "type": "stage_start",
+      "content": {
+        "stage": "gate"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:43",
+      "type": "stage_output",
+      "content": {
+        "stage": "gate",
+        "summary": "objective_issues 为空，报告重试次数 0 小于 3；复核报告正文结论「退回补正」、4 条阻塞项（critical 3 条、major 1 条）及补正清单 4 项，均与 material/policy 阶段的 findings 一致；报告对 consistency/risk 的「0 处矛盾、0 个风险信号」表述，也与上游 findings 一致，未发现报告表述冲突。"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:43",
+      "type": "stage_start",
+      "content": {
+        "stage": "deliver"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:43",
+      "type": "delivery",
+      "content": {
+        "summary": "交付完成：意见书/补正清单/台账/上报包，校验 8/8 项通过",
+        "files": {
+          "opinion": "C:\\Users\\yyt\\Desktop\\智能体\\实验报告-授信档案智审员\\credit-audit-agent\\output\\S02\\授信审查意见书.md",
+          "checklist": "C:\\Users\\yyt\\Desktop\\智能体\\实验报告-授信档案智审员\\credit-audit-agent\\output\\S02\\材料补正清单.md",
+          "ledger": "C:\\Users\\yyt\\Desktop\\智能体\\实验报告-授信档案智审员\\credit-audit-agent\\output\\review_ledger.csv",
+          "zip": "C:\\Users\\yyt\\Desktop\\智能体\\实验报告-授信档案智审员\\credit-audit-agent\\output\\S02\\S02_上报包.zip",
+          "result": "C:\\Users\\yyt\\Desktop\\智能体\\实验报告-授信档案智审员\\credit-audit-agent\\output\\S02\\review_result.json"
+        },
+        "validation": {
+          "意见书已落盘且含证据链章节": true,
+          "补正清单已落盘": true,
+          "台账行已写入": true,
+          "报告结论与补正项一致": true,
+          "上报包已生成": true,
+          "上报包含规定文件": true,
+          "材料命名符合上报规范": true,
+          "结论证据完整": true
+        },
+        "evidence_rate": "1.0000"
+      }
+    },
+    {
+      "ts": "2026-12-30T16:37:43",
+      "type": "memory_upsert",
+      "content": "C002"
+    },
+    {
+      "ts": "2026-12-30T16:37:43",
+      "type": "stage_output",
+      "content": {
+        "stage": "deliver",
+        "summary": "交付完成：意见书/补正清单/台账/上报包，校验 8/8 项通过"
+      }
+    }
+  ]
+}

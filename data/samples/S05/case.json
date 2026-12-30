@@ -1,0 +1,272 @@
+{
+  "case_id": "S05",
+  "cust_no": "C005",
+  "loan_type": "流动资金贷款",
+  "guarantee_type": "抵押",
+  "customer_type": "企业",
+  "profile_key": "流动资金贷款|抵押|企业",
+  "apply_amount_wan": 3500,
+  "apply_term_months": 24,
+  "review_date": "2026-12-17",
+  "financials": {
+    "total_assets_wan": 2600.0,
+    "total_liabilities_wan": 1100.0,
+    "current_assets_wan": 1200.0,
+    "current_liabilities_wan": 700.0,
+    "ebit_wan": 320.0,
+    "interest_expense_wan": 80.0,
+    "revenue_wan": 4800.0,
+    "net_profit_wan": 240.0
+  },
+  "guarantor": {
+    "name": "李某（模拟）",
+    "has_overdue": false,
+    "capacity_wan": 1000.0
+  },
+  "concentration_ratio": 0.18,
+  "business_info": {
+    "status": "存续",
+    "name": "某某农业发展有限公司",
+    "uscc": "91220100TEACH0001XY"
+  },
+  "docs": [
+    {
+      "file_id": "D01",
+      "doc_type": "授信申请书",
+      "filename": "S05_01_授信申请书.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": true,
+      "has_signature": true,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "统一社会信用代码",
+          "value": "91220100TEACH0001XY",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请金额",
+          "value": "3500",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请期限",
+          "value": "24",
+          "confidence": 0.95
+        },
+        {
+          "name": "营业收入",
+          "value": "4800",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D02",
+      "doc_type": "营业执照",
+      "filename": "S05_02_营业执照.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": false,
+      "has_signature": false,
+      "expiry_date": "2030-12-31",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "统一社会信用代码",
+          "value": "91220100TEACH0001XY",
+          "confidence": 0.95
+        },
+        {
+          "name": "有效期至",
+          "value": "2030-12-31",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D03",
+      "doc_type": "公司章程",
+      "filename": "S05_03_公司章程.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": false,
+      "has_signature": false,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "统一社会信用代码",
+          "value": "91220100TEACH0001XY",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D04",
+      "doc_type": "近三年财务报表",
+      "filename": "S05_04_近三年财务报表.pdf",
+      "pages": 3,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": true,
+      "has_signature": false,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "营业收入",
+          "value": "4800",
+          "confidence": 0.95
+        },
+        {
+          "name": "资产总额",
+          "value": "2600",
+          "confidence": 0.95
+        },
+        {
+          "name": "负债总额",
+          "value": "1100",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D05",
+      "doc_type": "银行流水",
+      "filename": "S05_05_银行流水.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": false,
+      "has_signature": false,
+      "expiry_date": "",
+      "months": 6,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "流水月份数",
+          "value": "6",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D06",
+      "doc_type": "征信报告",
+      "filename": "S05_06_征信报告.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": false,
+      "has_signature": false,
+      "expiry_date": "2030-12-31",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "有效期至",
+          "value": "2030-12-31",
+          "confidence": 0.95
+        },
+        {
+          "name": "逾期记录",
+          "value": "无",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D07",
+      "doc_type": "担保材料",
+      "filename": "S05_07_担保材料.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": true,
+      "has_signature": true,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "保证人",
+          "value": "李某（模拟）",
+          "confidence": 0.95
+        },
+        {
+          "name": "担保能力",
+          "value": "1000",
+          "confidence": 0.95
+        }
+      ]
+    },
+    {
+      "file_id": "D08",
+      "doc_type": "审批表",
+      "filename": "S05_08_审批表.pdf",
+      "pages": 1,
+      "quality": "clear",
+      "confidence": 0.95,
+      "has_seal": true,
+      "has_signature": true,
+      "expiry_date": "",
+      "months": 0,
+      "fields": [
+        {
+          "name": "客户名称",
+          "value": "某某农业发展有限公司",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请金额",
+          "value": "3500",
+          "confidence": 0.95
+        },
+        {
+          "name": "申请期限",
+          "value": "24",
+          "confidence": 0.95
+        }
+      ]
+    }
+  ],
+  "sample_note": "全部为教学用合成数据"
+}

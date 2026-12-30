@@ -1,0 +1,33 @@
+{
+  "cust_no": "C001",
+  "history": [
+    {
+      "case_id": "S01",
+      "date": "2026-12-17",
+      "conclusion": "通过",
+      "clause_nos": [],
+      "supplements": [],
+      "risk_tags": []
+    },
+    {
+      "case_id": "S01",
+      "date": "2026-12-17",
+      "conclusion": "通过",
+      "clause_nos": [],
+      "supplements": [],
+      "risk_tags": []
+    },
+    {
+      "case_id": "S01",
+      "date": "2026-12-17",
+      "conclusion": "通过",
+      "clause_nos": [],
+      "supplements": [],
+      "risk_tags": []
+    }
+  ],
+  "risk_tags": [],
+  "last_supplements": [],
+  "note": "历史送审 3 次；最近结论：通过；上次补件 0 项",
+  "updated_at": "2026-12-30T16:52:42"
+}
